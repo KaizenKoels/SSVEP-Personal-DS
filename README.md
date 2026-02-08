@@ -1,7 +1,7 @@
 # SSVEP-Personal-DS
 
 ## Overview
-This repository contains a personalized SSVEP EEG dataset collected to support research on personalization of SSVEP-based brain–computer interfaces (BCIs). The dataset and accompanying analysis charts were produced as part of the research study. Please consult [] for complete methods and analysis details.
+This repository contains a personalized SSVEP EEG dataset collected to support research on personalization of SSVEP-based brain–computer interfaces (BCIs). The dataset and accompanying analysis charts were produced as part of the research study. Please consult [1] for complete methods and analysis details.
 
 ## Repository structure
 Each subject has a dedicated folder named `S<number>` (e.g., `S1`, `S2`, …).
@@ -29,10 +29,13 @@ A file with `freq_0.00` corresponds to a baseline (background) EEG recording acq
 - Sampling rate: **250 Hz**
 - Trial duration: **6 seconds** per recorded baseline/stimulus epoch
 - Notch (bandstop) filter: 50 Hz mains suppression implemented with a rejection band approximately **45–55 Hz**
-- Refer to [] for exact preprocessing pipeline and recommended filtering/artefact rejection steps
+- Refer to [1] for exact preprocessing pipeline and recommended filtering/artefact rejection steps
 
 ## Usage recommendations
 This dataset is intended for research on SSVEP frequency selection and personalization in BCI systems. Users should explicitly consider the presence of both highly compatible and intentionally incompatible frequencies when training, evaluating, or benchmarking models.
 
 ## Citation
-Please cite the accompanying paper when using this dataset in academic or technical work: 
+Please cite the accompanying paper when using this dataset in academic or technical work:
+
+[1] Kozin A. V. **Personalization of Brain–Computer Interfaces Based on the SSVEP Paradigm Considering Individual User Response Characteristics** //*International Journal of Open Information Technologies*. – 2026. – Т. 14. – №. 2. – С. 98-110.  
+Available at: http://injoit.org/index.php/j1/article/view/2342/
